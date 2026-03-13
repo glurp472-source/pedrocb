@@ -13,13 +13,13 @@ A Python-based productivity tool designed to help users manage time using the Po
 
     Key Files: pomodoro.py
 
-  2. Simple Game
+  2. calculator
 
-    Status: Active / Development
+    Status: Active / complete
 
-    Tech Stack: Python + SQLite
+    Tech Stack: Python (tkinter)
 
-    Key Files: ...
+    Key Files: calculator.py
 🛠️ Tech Stack & Skills
 
     Languages: Python, html & css
